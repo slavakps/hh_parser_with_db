@@ -38,7 +38,8 @@ def insert_vacancy(company_id, vacancy):
         """
         INSERT INTO vacancies
         (company_id, title, salary_from, salary_to, url)
-        VALUES (%s, %s, %s, %s, %s)
+        VALUES (%s, %s, %s, %s, %s) 
+        ON CONFLICT (url) DO NOTHING
         """,
         (
             company_id,
