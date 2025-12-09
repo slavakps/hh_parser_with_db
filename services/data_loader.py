@@ -11,9 +11,6 @@ PER_PAGE = 20
 def get_vacancies_from_hh(company_name: str) -> List[Dict[str, Any]]:
     """
     Получает вакансии компании с hh.ru.
-
-    :param company_name: название компании
-    :return: список вакансий
     """
 
     params = {"text": company_name, "per_page": PER_PAGE, "page": 0}
