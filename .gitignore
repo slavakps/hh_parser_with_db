@@ -1,0 +1,8 @@
+# created by virtualenv automatically
+.venv/Lib
+.venv/
+__pycache__/
+.env
+.idea/
+*.pyc
+config.py
